@@ -1,3 +1,11 @@
+<a href="https://developers.google.com/profile/badges/nvidia-developer">
+  <img align="right"
+       src="./badge.svg"
+       width="70"
+       alt="Google Cloud & NVIDIA Community Member"
+       title="Google Cloud & NVIDIA Community Member" />
+</a>
+
 # AI Systems & GPU Automation
 
 We develop custom generative models, GPU-optimized inference tools, and end-to-end workflows for AI production.
@@ -20,10 +28,3 @@ Custom optimization tools for generative AI, video processing, and modern GPU ar
 **[Explore Models, Workflows & Research on Hugging Face →](https://huggingface.co/SOLRICKS)**
 
 ---
-
-<a href="https://developers.google.com/profile/badges/nvidia-developer">
-  <img src="./badge.svg"
-       width="70"
-       alt="Google Cloud & NVIDIA Community Member"
-       title="Google Cloud & NVIDIA Community Member" />
-</a>
