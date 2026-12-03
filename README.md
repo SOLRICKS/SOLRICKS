@@ -26,5 +26,3 @@ Custom optimization tools for generative AI, video processing, and modern GPU ar
 ---
 
 **[Explore Models, Workflows & Research on Hugging Face →](https://huggingface.co/SOLRICKS)**
-
----
