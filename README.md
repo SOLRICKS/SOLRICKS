@@ -1,4 +1,4 @@
-<a href="https://developers.google.com/profile/badges/nvidia-developer">
+<a href="https://g.dev/solricks">
   <img align="right"
        src="./badge.svg"
        width="70"
