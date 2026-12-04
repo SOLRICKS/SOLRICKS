@@ -1,4 +1,4 @@
-<a href="https://g.dev/solricks">
+<a href="https://g.dev/solricks" target="_blank" rel="noopener noreferrer">
   <img align="right"
        src="./badge.svg"
        width="70"
