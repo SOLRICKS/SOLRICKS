@@ -1,7 +1,3 @@
-<p align="right">
-  <i>Built for NVIDIA CUDA &amp; Grace Blackwell</i>
-</p>
-
 # AI Systems & GPU Automation
 
 We develop custom generative models, GPU-optimized inference tools, and end-to-end workflows for AI production.
