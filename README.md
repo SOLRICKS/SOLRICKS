@@ -1,5 +1,5 @@
 <p align="right">
-  <sub><i>Built for NVIDIA CUDA & Grace Blackwell</i></sub>
+  <i>Built for NVIDIA CUDA &amp; Grace Blackwell</i>
 </p>
 
 # AI Systems & GPU Automation
