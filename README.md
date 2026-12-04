@@ -1,10 +1,6 @@
-<a href="https://g.dev/solricks" target="_blank" rel="noopener noreferrer">
-  <img align="right"
-       src="./badge.svg"
-       width="70"
-       alt="Google Cloud & NVIDIA Community Member"
-       title="Google Cloud & NVIDIA Community Member" />
-</a>
+<p align="right">
+  <sub><i>Built for NVIDIA CUDA & Grace Blackwell</i></sub>
+</p>
 
 # AI Systems & GPU Automation
 
