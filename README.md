@@ -10,7 +10,7 @@ Custom optimization tools for generative AI, video processing, and modern GPU ar
 
 | Project | Description |
 | :--- | :--- |
-| **[GPU Optimizer](https://github.com/SOLRICKS/comfyui-solricks#gpu-optimizer)** | Multi-model GPU inference optimization, adaptive attention, and architecture-specific Triton kernel fusion. |
+| [GPU Optimizer](https://github.com/SOLRICKS/comfyui-solricks#gpu-optimizer) | Multi-model GPU inference optimization, adaptive attention, GEMM autotuning, memory scheduling, and architecture-specific Triton kernel fusion. |
 | **[MiniMax H3 Upscaler](https://github.com/SOLRICKS/comfyui-solricks)** | Video upscaling, VRAM-aware processing, and detail refinement. |
 | **[GB10-Attn](https://github.com/SOLRICKS/comfyui-solricks)** | Attention optimization for NVIDIA GB10 Grace Blackwell systems. |
 | **[Video Anti-Aliasing](https://github.com/SOLRICKS/comfyui-solricks)** | Motion-aware stabilization, temporal anti-aliasing, and detail enhancement. |
