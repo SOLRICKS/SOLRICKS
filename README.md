@@ -8,7 +8,7 @@ We develop custom generative models, GPU-optimized inference tools, and end-to-e
 
 | Project | Description |
 | :--- | :--- |
-| **[ComfyUI SOLRICKS](https://github.com/SOLRICKS/comfyui-solricks)** | GPU optimization, video processing, and generative AI tools for ComfyUI. |
+| **[ComfyUI SOLRICKS](https://github.com/SOLRICKS/comfyui-solricks)** | Multi-model GPU inference optimization, architecture-specific kernel fusion, adaptive memory scheduling, and advanced video processing for ComfyUI. |
 | **[GPU Runtime Toolkit](https://github.com/SOLRICKS/gpu-runtime-toolkit)** | GPU runtime diagnostics, compatibility testing, and inference optimization tools. |
 
 ---
